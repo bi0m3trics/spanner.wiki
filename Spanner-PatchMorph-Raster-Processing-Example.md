@@ -16,6 +16,7 @@ The input raster is set using the `system.file` function to point to an example 
 r <- system.file("extdata", "FtValleyClipCHM.tif", package="spanner")
 r <- terra::rast(r)
 ```
+![image](https://github.com/user-attachments/assets/cbfb98cf-acca-42f3-858a-f29e9b5d676b)
 
 ## Define Parameters
 
@@ -41,6 +42,8 @@ This function processes the rasters based on the patchmorph parameters defined a
 # Process the rasters based on the patchmorph parameters
 rasters <- process_rasters_patchmorph(r, suitList, gapList, spurList)
 ```
+![image](https://github.com/user-attachments/assets/563d2e7a-90f1-446c-bc6f-b0c0c0973c3c)
+
 
 ## Visualize Processed Rasters
 
@@ -50,6 +53,7 @@ You can plot a specific raster from the result using its name, as shown below.
 # Plot the raster named "suit_2_gap_2_spur_10"
 plot_raster_by_name(rasters, "suit_2_gap_2_spur_10")
 ```
+![image](https://github.com/user-attachments/assets/04cba89a-5983-44f2-b68c-296e7f42ced7)
 
 ## Summing Rasters by Suitability
 
@@ -68,9 +72,4 @@ You can plot a specific summed raster by its name.
 # Plot the raster named "suit_2_sum"
 plot_raster_by_name(rSumList, "suit_2_sum")
 ```
-
-### Example Output
-The result of `plot_raster_by_name` will visualize the raster identified by the name parameter, allowing for analysis of raster data processed with different suitability, gap, and spur parameters.
-```
-
-Let me know if you need further adjustments!
+![image](https://github.com/user-attachments/assets/823c78c3-f006-4003-be00-5be4a60f4d96)
