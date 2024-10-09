@@ -42,9 +42,6 @@ This function processes the rasters based on the patchmorph parameters defined a
 # Process the rasters based on the patchmorph parameters
 rasters <- process_rasters_patchmorph(r, suitList, gapList, spurList)
 ```
-![image](https://github.com/user-attachments/assets/563d2e7a-90f1-446c-bc6f-b0c0c0973c3c)
-
-
 ## Visualize Processed Rasters
 
 You can plot a specific raster from the result using its name, as shown below.
