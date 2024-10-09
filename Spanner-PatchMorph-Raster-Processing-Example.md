@@ -12,8 +12,9 @@ library(spanner)
 The input raster is set using the `system.file` function to point to an example raster within the `spanner` package.
 
 ```r
-# Set the path to the input raster
+# Set the path to the input raster and read it as a terra::rast
 r <- system.file("extdata", "FtValleyClipCHM.tif", package="spanner")
+r <- terra::rast(r)
 ```
 
 ## Define Parameters
