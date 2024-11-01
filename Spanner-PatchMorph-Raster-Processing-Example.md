@@ -25,8 +25,8 @@ Set the suitability levels, gap distances, and spur distances to define the cond
 ```r
 # Define the suitability levels, gap distances, and spur distances
 suitList <- c(-Inf, 2, Inf)
-gapList <- seq(1, 10, by = 2)
-spurList <- seq(1, 10, by = 2)
+gapList <- seq(2, 10, by = 2)
+spurList <- seq(2, 10, by = 2)
 ```
 
 ### Explanation of Parameters:
