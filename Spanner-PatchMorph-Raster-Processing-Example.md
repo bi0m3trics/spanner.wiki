@@ -16,7 +16,7 @@ The input raster is set using the `system.file` function to point to an example 
 r <- system.file("extdata", "FtValleyClipCHM.tif", package="spanner")
 r <- terra::rast(r)
 ```
-![image](https://github.com/user-attachments/assets/cbfb98cf-acca-42f3-858a-f29e9b5d676b)
+![image](https://github.com/user-attachments/assets/c3990fe2-e099-448d-aad2-c95e272a356d)
 
 ## Define Parameters
 
@@ -50,7 +50,7 @@ You can plot a specific raster from the result using its name, as shown below.
 # Plot the raster named "suit_2_gap_2_spur_10"
 plot_raster_by_name(rasters, "suit_2_gap_2_spur_10")
 ```
-![image](https://github.com/user-attachments/assets/04cba89a-5983-44f2-b68c-296e7f42ced7)
+![image](https://github.com/user-attachments/assets/ea76c63e-d4e0-4ff9-97c6-1837dcad6759)
 
 ## Summing Rasters by Suitability
 
@@ -69,4 +69,4 @@ You can plot a specific summed raster by its name.
 # Plot the raster named "suit_2_sum"
 plot_raster_by_name(rSumList, "suit_2_sum")
 ```
-![image](https://github.com/user-attachments/assets/823c78c3-f006-4003-be00-5be4a60f4d96)
+![image](https://github.com/user-attachments/assets/47823ace-c2ab-492f-b81b-094bea460697)
