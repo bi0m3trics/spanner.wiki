@@ -92,8 +92,10 @@ Where:
 You can use the `calculate_lai` function with a set of vertical height values to compute the LAI for a given canopy.
 
 ```r
+dz = 1
+z0 = 2
 z_values <- c(1, 3, 5, 7, 9, 11) # Example height values
-lai <- calculate_lai(z_values, dz = 1, z0 = 2)
+lai <- calculate_lai(z_values, dz = dz, z0 = z0)
 print(lai)
 ```
 
