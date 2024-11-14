@@ -93,4 +93,7 @@ output <- catalog_apply(catalog, process_spanner_ctg)
 
 ## Example Output
 
-The result of `catalog_apply` will be a list of tree locations derived from each chunk of the LAS catalog.
+The result of `catalog_apply` will be a list of tree locations derived from each chunk of the LAS catalog. Use the following command to combine them into one sf object.
+```r
+combined_output <- do.call(rbind, output)
+```
