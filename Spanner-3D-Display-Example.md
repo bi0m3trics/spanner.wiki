@@ -33,6 +33,7 @@ This section segments trees in the LAS file using the Li et al. (2012) algorithm
 ```r
 las <- segment_trees(las, li2012(dt1 = 1.4))
 ```
+<img src="https://github.com/user-attachments/assets/9cb8680e-cba0-4dc1-a7e8-e4fc4eb41b1c" width="600">
 
 ### Custom Color Palette
 
@@ -78,5 +79,6 @@ display_las_3d <- function(las, point_size = 3) {
 # Display the LAS data in 3D
 display_las_3d(las)
 ```
+<img src="https://github.com/user-attachments/assets/3797d4ad-3285-421f-9962-eba2121e15b7" width="600">
 
 The above code will create an interactive 3D scatter plot of the LAS data, colored by `treeID`, allowing you to explore the point cloud in a 3D space.
